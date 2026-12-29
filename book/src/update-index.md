@@ -1,4 +1,4 @@
-# Generate the Index
+# Generate the index
 
 On the offline network, use `update-index` to generate a registry index from the
 `.crate` files.

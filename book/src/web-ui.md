@@ -7,8 +7,8 @@ $ zerus serve new-mirror --manifests manifests/
 ```
 
 The manifests page shows each manifest, with the number of its crates that are in the
-mirror and the number that `cull` removed. The *un-manifested* row has the crates that
-are in the mirror and in no manifest, which are the crates for the next transfer.
+mirror and the number that `cull` removed. Crates that are in the mirror but in no
+manifest are for the next transfer. The first row counts them as *un-manifested*.
 
 ![The manifests page](./images/manifests.png)
 
@@ -18,7 +18,7 @@ to another computer can change this time. To keep it, use a command such as `cp 
 
 ![A manifest page](./images/manifest.png)
 
-The un-manifested page shows the crates for the next transfer.
+Click that row to see the list of these crates.
 
 ![The un-manifested page](./images/unmanifested.png)
 

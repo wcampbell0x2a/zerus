@@ -1,4 +1,4 @@
-# Build With the Mirror
+# Build with the mirror
 
 Add this to `.cargo/config.toml`. Replace `[IP]` with the server address, and
 change the port if `zerus serve` does not use 8080.

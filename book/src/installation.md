@@ -7,4 +7,4 @@ $ cargo install zerus --locked
 
 Or download a binary from [GitHub releases](https://github.com/wcampbell0x2a/zerus/releases).
 
-For a container image, see [Serve With Docker](./serve.md#serve-with-docker).
+For a container image, see [Serve with Docker](./serve.md#serve-with-docker).

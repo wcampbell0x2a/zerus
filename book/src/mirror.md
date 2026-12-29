@@ -1,4 +1,4 @@
-# Download Crates
+# Download crates
 
 Use `zerus mirror` to download the `.crate` files for the dependencies of your projects.
 ```console

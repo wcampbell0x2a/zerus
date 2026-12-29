@@ -1,4 +1,4 @@
-# Serve the Mirror
+# Serve the mirror
 
 Use `zerus serve` to serve the registry. It serves a sparse index, the crate downloads,
 a search API, and a [web UI](./web-ui.md).
