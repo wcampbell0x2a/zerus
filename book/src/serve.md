@@ -1,10 +1,14 @@
-# Serve the Mirror
+# Serve the mirror
 
 Use `zerus serve` to serve the registry. It serves a sparse index, the crate downloads,
 a search API, and a [web UI](./web-ui.md).
 ```console
 $ zerus serve new-mirror --bind 0.0.0.0:8080
 ```
+
+The server has no login and no TLS. By default, it listens on port 8080 of all network
+interfaces, so any computer that can connect to it can read the mirror. To accept only
+connections from the same computer, use `--bind 127.0.0.1:8080`.
 
 To log the requests:
 ```console

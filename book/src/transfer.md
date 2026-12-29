@@ -1,4 +1,4 @@
-# Transfer to an Offline Network
+# Transfer to an offline network
 
 Copy the mirror directory to your proxy or offline network.
 
@@ -13,10 +13,11 @@ $ zerus cull new-mirror manifests/*.txt                             # remove the
 $ zerus generate-manifest new-mirror -o manifests/$(date +%F).txt   # record this transfer
 ```
 
-Copy `new-mirror` to the offline network, and keep `manifests/` on this side.
+Copy `new-mirror` to the offline network, and keep `manifests/` on the computer with
+internet access.
 
-`cull` takes one or more manifest files, and removes all the crates in them. To see
-what it removes, and not remove it, use `--dry-run`.
+`cull` takes one or more manifest files, and removes all the crates in them. To list
+the crates without removing them, use `--dry-run`.
 
 On the offline network, merge the new crates into the mirror, then
 [generate the index](./update-index.md) again.
