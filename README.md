@@ -27,7 +27,7 @@ $ zerus mirror new-mirror Cargo.toml                         # download the crat
 $ zerus mirror new-mirror --crate serde@1.0.210              # download a crate and its dependencies
 $ zerus cull new-mirror manifests/*.txt                      # remove the crates of previous transfers
 $ zerus generate-manifest new-mirror -o manifests/$(date +%F).txt  # record this transfer
-$ zerus update-index new-mirror --dl-url http://[IP]         # on the offline network
+$ zerus update-index new-mirror --dl-url http://[IP]:8080         # on the offline network
 $ zerus serve new-mirror --manifests manifests/              # serve the registry and the web UI
 ```
 

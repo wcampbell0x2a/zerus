@@ -12,8 +12,9 @@ are in the mirror and in no manifest, which are the crates for the next transfer
 
 ![The manifests page](./images/manifests.png)
 
-A manifest page shows its crates, with the time that `zerus mirror` wrote each one. Click
-a column header to sort, and click it again to reverse the sort.
+A manifest page shows its crates, with the modification time of each `.crate` file. A copy
+to another computer can change this time. To keep it, use a command such as `cp -p` or
+`rsync -t`. Click a column header to sort, and click it again to reverse the sort.
 
 ![A manifest page](./images/manifest.png)
 

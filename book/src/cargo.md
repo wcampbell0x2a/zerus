@@ -1,15 +1,16 @@
 # Build With the Mirror
 
-Add this to `.cargo/config.toml`. Replace `[IP]` with the server address.
+Add this to `.cargo/config.toml`. Replace `[IP]` with the server address, and
+change the port if `zerus serve` does not use 8080.
 ```toml
 [source.zerus]
-registry = "sparse+http://[IP]/crates.io-index/"
+registry = "sparse+http://[IP]:8080/crates.io-index/"
 
 [source.crates-io]
 replace-with = "zerus"
 
 [registries.zerus]
-index = "sparse+http://[IP]/crates.io-index/"
+index = "sparse+http://[IP]:8080/crates.io-index/"
 ```
 
 ## Search
